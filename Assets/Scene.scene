@@ -1326,8 +1326,8 @@
     {}
   ScriptInputs:
     "":
-      meshyApiKey: msy_m7KXuLs7ys9wmUbOCu5YzqpZKVKhZI497xh7
-      openaiApiKey: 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
+      meshyApiKey: 
+      openaiApiKey: 
   ScriptTypes:
     "":
       {}
