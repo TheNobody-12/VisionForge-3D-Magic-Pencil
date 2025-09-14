@@ -1,0 +1,43 @@
+- !<AssetImportMetadata/5b7737c1-b8ea-46b5-a8af-e00469caafaa>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 68f8f289-a6f1-4d9f-83f2-66d63cf9f69c
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 68f8f289-a6f1-4d9f-83f2-66d63cf9f69c
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> b5339e92-0b25-4cff-bc86-a79468bef92c
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/b5339e92-0b25-4cff-bc86-a79468bef92c>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 1e62265d-12c9-477b-bc49-e082543ce237
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ScriptInputsHidden:
+    snap3DFactory: false
+    statusText: false
+    targetPosition: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - snap3DFactory: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      statusText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      targetPosition: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

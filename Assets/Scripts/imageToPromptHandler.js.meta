@@ -1,0 +1,51 @@
+- !<AssetImportMetadata/c4ddcffb-383d-434e-a16c-3db3dfe13def>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 2e5a5991-71ab-459a-84bc-108cd40a576a
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 2e5a5991-71ab-459a-84bc-108cd40a576a
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> f4cb1241-66d8-4f41-a104-bdee1135f7cc
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/f4cb1241-66d8-4f41-a104-bdee1135f7cc>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 3fff1952-b906-4601-a5ee-6cd3dfade3e9
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ScriptInputsHidden:
+    cameraModule: false
+    iht: false
+    internetModule: false
+    placeholderPrefab: false
+    previewImage: false
+    rsm: false
+    statusText: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - cameraModule: !<reference.CameraModule> 69497be0-97a2-46bc-81be-e40345398d8f
+      rsm: !<reference.RemoteServiceModule> 3baa5051-b0e7-46e2-b1d5-e738f9d4f778
+      internetModule: !<reference.InternetModule> 2f8f9721-c1b4-4cb9-8d0c-175dae37317b
+      iht: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      previewImage: !<reference.Image> 00000000-0000-0000-0000-000000000000
+      statusText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      placeholderPrefab: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
